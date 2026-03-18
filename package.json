@@ -1,12 +1,14 @@
 {
-  "name": "minimal-repro",
+  "name": "frameless-window-resize",
   "version": "1.0.0",
-  "description": "A minimal Electron application",
+  "description": "Minimally-reproducible example of a frameless window resizing issue with MAS-built applications on macOS.",
   "main": "main.js",
   "scripts": {
-    "start": "electron ."
+    "start": "electron .",
+    "package-mas-x64": "npx @electron/packager . --platform=mas --arch-x64 --overwrite",
+    "package-mas-arm64": "npx @electron/packager . --platform=mas --arch-arm64 --overwrite"
   },
-  "repository": "https://github.com/electron/minimal-repro",
+  "repository": "https://github.com/mgalla10/frameless-window-resize",
   "keywords": [
     "Electron",
     "quick",
@@ -17,6 +19,7 @@
   "author": "GitHub",
   "license": "CC0-1.0",
   "devDependencies": {
-    "electron": "^40.8.0"
+    "@electron/packager": "^18.4.4",
+    "electron": "40.8.4"
   }
 }

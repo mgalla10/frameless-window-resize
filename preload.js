@@ -15,4 +15,5 @@ window.addEventListener('DOMContentLoaded', () => {
   for (const type of ['chrome', 'node', 'electron']) {
     replaceText(`${type}-version`, process.versions[type])
   }
+  document.getElementById("mas-build").innerText = process.mas ? "is" : "is not";
 })
